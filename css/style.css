@@ -1,0 +1,170 @@
+/* Reset layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Box Form & List */
+.form-box,
+.list-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+/* Judul box */
+.form-box h2,
+.list-box h2 {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+/* Form input */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Jam digital */
+#clock {
+  margin: -4px 0 12px;
+  font-size: 14px;
+  color: #555;
+  font-style: italic;
+}
+
+/* Tombol */
+button {
+  background: linear-gradient(to right, #c084fc, #60a5fa);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Statistik */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.stat {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  width: 30%;
+  text-align: center;
+}
+
+/* Daftar kegiatan */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  padding: 12px 16px;
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  text-align: left;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.task-list li h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.task-list li p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.task-list .deadline {
+  color: #1e40af;
+}
+
+.task-list .priority {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Tautan opsional */
+.task-list a {
+  display: inline-block;
+  margin-top: 5px;
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.task-list a:hover {
+  text-decoration: underline;
+} 
+
+.task.done {
+  border-left: 6px solid #10b981; /* hijau */
+}
+.task.inprogress {
+  border-left: 6px solid #f59e0b; /* oranye */
+}
+.task.pending {
+  border-left: 6px solid #ef4444; /* merah */
+}
